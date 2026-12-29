@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balance ejecutivo | AndesBPO S.A.S. – Migración Colombia</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="img/logo_andes.png" alt="AndesBPO S.A.S."><span class="brand-sep"></span><img class="migracion" src="img/logo_migracion.webp" alt="Migración Colombia"></div>
+  <div class="topmeta">BALANCE EJECUTIVO <span>·</span> CORTE 28 DIC 2026</div>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="eyebrow">ANDESBPO S.A.S. · OPERACIÓN MIGRACIÓN COLOMBIA</div>
+  <h1>Balance de la operación<br><em>y estado de los procesos</em></h1>
+  <p class="hero-copy">Resultados, avances y aspectos de atención durante la vigencia contractual.</p>
+  <div class="hero-bottom"><span>INFORME EJECUTIVO</span><span>28 DE DICIEMBRE DE 2026</span></div>
+</section>
+<nav class="tabs" aria-label="Secciones">
+<a href="#resumen">Resumen</a><a href="#indicadores">Indicadores</a><a href="#procesos">Procesos</a><a href="#hallazgos">Hallazgos</a><a href="#cierre">Cierre</a>
+</nav>
+<section class="section" id="resumen">
+  <div class="section-head"><div><div class="eyebrow">01 / VISIÓN GENERAL</div><h2>Resumen ejecutivo</h2></div><p>Lectura consolidada de los resultados contractuales disponibles.</p></div>
+  <div class="kpi-grid" id="kpis"></div>
+  <div class="insight"><span class="insight-mark">↗</span><div><b>Lectura general</b><p>Los resultados de diciembre reflejan un desempeño favorable en los principales indicadores de atención, calidad, oportunidad y soporte, con cumplimiento de las metas establecidas en los indicadores reportados.</p></div></div>
+</section>
+<section class="section alt" id="indicadores">
+ <div class="section-head"><div><div class="eyebrow">02 / DESEMPEÑO CONTRACTUAL</div><h2>Comportamiento de indicadores</h2></div><p>Comparativo mensual de mayo a diciembre de 2026. Los valores se presentan según la matriz suministrada.</p></div>
+ <div class="filter-row"><label for="groupFilter">Filtrar por proceso</label><select id="groupFilter"><option value="Todos">Todos los procesos</option></select></div>
+ <div id="indicatorCards" class="indicator-list"></div>
+</section>
+<section class="section" id="procesos">
+ <div class="section-head"><div><div class="eyebrow">03 / ESTADO DE LOS PROCESOS</div><h2>Resultados por frente operativo</h2></div><p>Organización de los indicadores según el proceso al que corresponden en la matriz contractual.</p></div>
+ <div id="processGrid" class="process-grid"></div>
+</section>
+<section class="section alt" id="hallazgos">
+ <div class="section-head"><div><div class="eyebrow">04 / LECTURA GERENCIAL</div><h2>Hallazgos y aspectos de atención</h2></div><p>Conclusiones derivadas de los valores y observaciones disponibles en el archivo.</p></div>
+ <div class="finding-grid">
+  <article class="finding positive"><span>01 · FORTALEZAS</span><h3>Resultados que superan la meta</h3><p>En diciembre, el nivel de servicio Inbound, el nivel de atención, los tiempos medios de operación, la ocupación, la satisfacción, la precisión ECU/ECN y los indicadores de apoyo logístico se ubican dentro de los umbrales definidos.</p></article>
+  <article class="finding watch"><span>02 · SEGUIMIENTO</span><h3>Indicadores cercanos al umbral</h3><p>El nivel de servicio virtual registra 82% frente a una meta de 80%. Aunque cumple, conviene mantener seguimiento para evitar retrocesos. La ocupación se mantiene en 75%, por encima del mínimo contractual de 57%.</p></article>
+  <article class="finding caution"><span>03 · OPORTUNIDADES DE FORTALECIMIENTO</span><h3>Consolidación del servicio virtual</h3><p>El canal virtual presenta oportunidades para fortalecer la estabilidad de sus niveles de servicio, considerando las variaciones registradas durante los últimos meses y el resultado de diciembre, que se ubicó en el 82%, próximo al umbral mínimo establecido. En este sentido, resulta importante continuar trabajando en el seguimiento de la operación, la optimización de los tiempos de atención y el fortalecimiento de las estrategias que permitan mantener resultados sostenibles y una atención oportuna a los ciudadanos.</p></article>
+ </div>
+</section>
+<section class="section" id="cierre">
+ <div class="section-head"><div><div class="eyebrow">05 / CONCLUSIÓN</div><h2>Balance y cierre</h2></div></div>
+ <div class="closing"><p>Durante la vigencia del contrato, AndesBPO S.A.S. consolidó una operación orientada al cumplimiento de los compromisos establecidos, fortaleciendo sus procesos y manteniendo resultados favorables en los principales indicadores de atención, calidad, oportunidad y satisfacción. Estos resultados reflejan el compromiso del equipo de trabajo y la capacidad de adaptación frente a las exigencias operativas. Asimismo, los aprendizajes y retos identificados constituyen una oportunidad para continuar fortaleciendo la gestión, optimizar los procesos y mantener la calidad del servicio brindado a los ciudadanos.</p></div>
+ <div class="footer-logos"><img src="img/logo_andes.png" alt="AndesBPO S.A.S."><img src="img/logo_migracion.webp" alt="Migración Colombia"></div>
+ 
+</section>
+</main>
+<footer><span>ANDESBPO S.A.S. · MIGRACIÓN COLOMBIA</span><button onclick="window.print()">Imprimir / Guardar PDF</button><span id="pageDate">BALANCE EJECUTIVO</span></footer>
+<script src="js/datos.js"></script><script src="js/dashboard.js"></script>
+</body></html>
